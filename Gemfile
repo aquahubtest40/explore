@@ -4,7 +4,7 @@ gem "faraday", "2.13.4"
 gem "faraday-retry", "2.3.2"
 gem "github-pages", "~> 232", group: :jekyll_plugins
 gem "json", "2.14.1"
-gem "language_server-protocol", "3.17.0.5"
+gem "language_server-protocol", "3.17.0.6"
 gem "nokogiri", "~> 1.18.10"
 gem "rake", "13.3.0"
 gem "rubocop", "1.80.2"
